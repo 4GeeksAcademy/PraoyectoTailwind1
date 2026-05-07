@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard de Influencer | Impacto y Conversiones</title>
+    <meta
+      name="description"
+      content="Dashboard de negocio para influencer: comisiones, conversiones, engagement y rendimiento por plataforma y producto."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="min-h-screen bg-[#050f2b] text-slate-100 antialiased">
+    <header class="border-b border-[#2a467a] bg-[#0c214d]/95 backdrop-blur">
+      <div class="mx-auto flex w-full max-w-7xl flex-col gap-4 px-4 py-5 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <p class="text-xs font-medium uppercase tracking-[0.18em] text-[#f34ec5]">Influencer Analytics Hub</p>
+            <h1 class="mt-1 text-2xl font-bold">
+              Dashboard de Comisiones y Rendimiento
+            </h1>
+          </div>
+          <div class="flex items-center gap-2">
+            <button
+              class="rounded-full border border-[#2a467a] bg-[#102a5c] px-3 py-1.5 text-sm font-medium text-[#b8c6ea] shadow-sm transition hover:border-[#f34ec5] hover:text-[#f34ec5]"
+              type="button"
+            >
+              Últimos 30 días
+            </button>
+            <button
+              class="rounded-full bg-[#1d4ed8] px-3 py-1.5 text-sm font-medium text-white shadow-sm transition hover:bg-[#2563eb]"
+              type="button"
+            >
+              Exportar reporte
+            </button>
+          </div>
+        </div>
+
+        <nav aria-label="Navegación de secciones" class="overflow-x-auto">
+          <ul class="flex min-w-max items-center gap-2 text-sm font-medium">
+            <li><a href="#kpis" class="rounded-full bg-[#f34ec5] px-3 py-1.5 text-white">KPIs</a></li>
+            <li><a href="#drivers" class="rounded-full border border-[#2a467a] bg-[#102a5c] px-3 py-1.5 text-[#b8c6ea]">Drivers</a></li>
+            <li>
+              <a href="#operacional" class="rounded-full border border-[#2a467a] bg-[#102a5c] px-3 py-1.5 text-[#b8c6ea]"
+                >Operacional</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="mx-auto flex w-full max-w-7xl flex-col gap-8 px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
+      <section id="kpis" aria-labelledby="kpis-title" class="space-y-4">
+        <div class="flex items-end justify-between gap-3">
+          <div>
+            <h2 id="kpis-title" class="text-xl font-bold">Bloque Superior · KPIs</h2>
+            <p class="text-sm text-[#8ea6d9]">Resumen ejecutivo para decisiones rápidas.</p>
+          </div>
+          <span class="rounded-full bg-[#153b74] px-3 py-1 text-xs font-semibold text-[#7bd4ff]">Actualizado hace 2 min</span>
+        </div>
+
+        <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="rounded-2xl bg-[#102a5c] p-4 shadow-sm ring-1 ring-[#2a467a]">
+            <p class="text-xs font-semibold uppercase tracking-wide text-[#7e96cc]">Comisiones generadas</p>
+            <p class="mt-2 text-2xl font-bold text-slate-100">€4,815</p>
+            <p class="mt-1 text-sm text-[#7bd4ff]">+18.4% vs mes anterior</p>
+          </article>
+
+          <article class="rounded-2xl bg-[#102a5c] p-4 shadow-sm ring-1 ring-[#2a467a]">
+            <p class="text-xs font-semibold uppercase tracking-wide text-[#7e96cc]">Producto top por ingresos</p>
+            <p class="mt-2 text-2xl font-bold text-slate-100">Producto B</p>
+            <p class="mt-1 text-sm text-[#8ea6d9]">€2,760 en ventas · 15% comisión</p>
+          </article>
+
+          <article class="rounded-2xl bg-[#102a5c] p-4 shadow-sm ring-1 ring-[#2a467a]">
+            <p class="text-xs font-semibold uppercase tracking-wide text-[#7e96cc]">Tasa de conversión</p>
+            <p class="mt-2 text-2xl font-bold text-slate-100">4.7%</p>
+            <p class="mt-1 text-sm text-[#7bd4ff]">+0.9 pts por optimización de CTA</p>
+          </article>
+
+          <article class="rounded-2xl bg-[#102a5c] p-4 shadow-sm ring-1 ring-[#2a467a]">
+            <p class="text-xs font-semibold uppercase tracking-wide text-[#7e96cc]">ROAS promedio</p>
+            <p class="mt-2 text-2xl font-bold text-slate-100">3.9x</p>
+            <p class="mt-1 text-sm text-[#8ea6d9]">Ingresos / Costes por plataforma</p>
+          </article>
+
+          <article class="rounded-2xl bg-[#102a5c] p-4 shadow-sm ring-1 ring-[#2a467a]">
+            <p class="text-xs font-semibold uppercase tracking-wide text-[#7e96cc]">Engagement rate global</p>
+            <p class="mt-2 text-2xl font-bold text-slate-100">6.8%</p>
+            <p class="mt-1 text-sm text-[#7bd4ff]">+1.1 pts en contenidos cortos</p>
+          </article>
+
+          <article class="rounded-2xl bg-[#102a5c] p-4 shadow-sm ring-1 ring-[#2a467a]">
+            <p class="text-xs font-semibold uppercase tracking-wide text-[#7e96cc]">Volumen total</p>
+            <p class="mt-2 text-2xl font-bold text-slate-100">9,420</p>
+            <p class="mt-1 text-sm text-[#8ea6d9]">Impresiones: 126k · Clics: 5,940</p>
+          </article>
+
+          <article class="rounded-2xl bg-[#102a5c] p-4 shadow-sm ring-1 ring-[#2a467a]">
+            <p class="text-xs font-semibold uppercase tracking-wide text-[#7e96cc]">MRR estimado</p>
+            <p class="mt-2 text-2xl font-bold text-slate-100">€2,140</p>
+            <p class="mt-1 text-sm text-[#8ea6d9]">Suscripciones activas: 146</p>
+          </article>
+
+          <article class="rounded-2xl bg-[#102a5c] p-4 shadow-sm ring-1 ring-[#2a467a]">
+            <p class="text-xs font-semibold uppercase tracking-wide text-[#7e96cc]">CSAT / NPS</p>
+            <p class="mt-2 text-2xl font-bold text-slate-100">91% / 54</p>
+            <p class="mt-1 text-sm text-[#7bd4ff]">Satisfacción alta en Producto C</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="drivers" aria-labelledby="drivers-title" class="space-y-4">
+        <div>
+          <h2 id="drivers-title" class="text-xl font-bold">Bloque Intermedio · Drivers</h2>
+          <p class="text-sm text-[#8ea6d9]">Factores que explican qué está impulsando el resultado.</p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-4 lg:grid-cols-3">
+          <article class="rounded-2xl bg-[#102a5c] p-4 shadow-sm ring-1 ring-[#2a467a] lg:col-span-2">
+            <h3 class="text-base font-semibold text-slate-100">Funnel de conversión por etapas</h3>
+            <p class="mt-1 text-sm text-[#8ea6d9]">Desde alcance hasta venta confirmada.</p>
+            <div class="mt-4 space-y-3">
+              <div>
+                <div class="mb-1 flex items-center justify-between text-xs font-medium text-[#8ea6d9]">
+                  <span>Alcance</span><span>126,000</span>
+                </div>
+                <div class="h-2 rounded-full bg-[#203f79]">
+                  <div class="h-2 w-full rounded-full bg-[#3f6ed8]"></div>
+                </div>
+              </div>
+              <div>
+                <div class="mb-1 flex items-center justify-between text-xs font-medium text-[#8ea6d9]">
+                  <span>Clics</span><span>5,940</span>
+                </div>
+                <div class="h-2 rounded-full bg-[#203f79]">
+                  <div class="h-2 w-[72%] rounded-full bg-[#f34ec5]"></div>
+                </div>
+              </div>
+              <div>
+                <div class="mb-1 flex items-center justify-between text-xs font-medium text-[#8ea6d9]">
+                  <span>Leads</span><span>1,820</span>
+                </div>
+                <div class="h-2 rounded-full bg-[#203f79]">
+                  <div class="h-2 w-[49%] rounded-full bg-[#6aa7ff]"></div>
+                </div>
+              </div>
+              <div>
+                <div class="mb-1 flex items-center justify-between text-xs font-medium text-[#8ea6d9]">
+                  <span>Ventas</span><span>593</span>
+                </div>
+                <div class="h-2 rounded-full bg-[#203f79]">
+                  <div class="h-2 w-[31%] rounded-full bg-[#7bd4ff]"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="rounded-2xl bg-[#102a5c] p-4 shadow-sm ring-1 ring-[#2a467a]">
+            <h3 class="text-base font-semibold text-slate-100">Calidad de leads</h3>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li class="flex items-center justify-between rounded-xl bg-[#132f67] px-3 py-2">
+                <span>Leads cualificados</span><strong class="text-slate-100">68%</strong>
+              </li>
+              <li class="flex items-center justify-between rounded-xl bg-[#132f67] px-3 py-2">
+                <span>Attendance rate</span><strong class="text-slate-100">74%</strong>
+              </li>
+              <li class="flex items-center justify-between rounded-xl bg-[#132f67] px-3 py-2">
+                <span>Pass rate</span><strong class="text-slate-100">59%</strong>
+              </li>
+              <li class="flex items-center justify-between rounded-xl bg-[#132f67] px-3 py-2">
+                <span>Churn mensual</span><strong class="text-[#f34ec5]">3.4%</strong>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
+          <article class="rounded-2xl bg-[#102a5c] p-4 shadow-sm ring-1 ring-[#2a467a]">
+            <h3 class="text-base font-semibold text-slate-100">Rendimiento por plataforma</h3>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li class="rounded-xl bg-[#132f67] p-3">
+                <div class="flex items-center justify-between">
+                  <span class="font-medium text-slate-100">Instagram</span><span class="text-[#7bd4ff]">ROAS 4.2x</span>
+                </div>
+                <p class="mt-1 text-[#8ea6d9]">Conv: 5.1% · Engagement: 7.6%</p>
+              </li>
+              <li class="rounded-xl bg-[#132f67] p-3">
+                <div class="flex items-center justify-between">
+                  <span class="font-medium text-slate-100">TikTok</span><span class="text-[#7bd4ff]">ROAS 3.8x</span>
+                </div>
+                <p class="mt-1 text-[#8ea6d9]">Conv: 4.9% · Engagement: 8.2%</p>
+              </li>
+              <li class="rounded-xl bg-[#132f67] p-3">
+                <div class="flex items-center justify-between">
+                  <span class="font-medium text-slate-100">YouTube</span><span class="text-[#7bd4ff]">ROAS 3.1x</span>
+                </div>
+                <p class="mt-1 text-[#8ea6d9]">Conv: 3.6% · Engagement: 5.4%</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="rounded-2xl bg-[#102a5c] p-4 shadow-sm ring-1 ring-[#2a467a]">
+            <h3 class="text-base font-semibold text-slate-100">Rendimiento por producto</h3>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li class="flex items-center justify-between rounded-xl bg-[#132f67] px-3 py-2">
+                <span>Producto A (€50)</span><strong>Comisión €1,110</strong>
+              </li>
+              <li class="flex items-center justify-between rounded-xl bg-[#132f67] px-3 py-2">
+                <span>Producto B (€120)</span><strong>Comisión €2,760</strong>
+              </li>
+              <li class="flex items-center justify-between rounded-xl bg-[#132f67] px-3 py-2">
+                <span>Producto C (€80)</span><strong>Comisión €945</strong>
+              </li>
+            </ul>
+            <p class="mt-3 text-xs text-[#7e96cc]">Producto B lidera en ingresos; Producto A convierte mejor en mobile.</p>
+          </article>
+
+          <article class="rounded-2xl bg-[#102a5c] p-4 shadow-sm ring-1 ring-[#2a467a] md:col-span-2 xl:col-span-1">
+            <h3 class="text-base font-semibold text-slate-100">Actividad y engagement</h3>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li class="flex items-center justify-between rounded-xl bg-[#132f67] px-3 py-2">
+                <span>Posts publicados</span><strong>42</strong>
+              </li>
+              <li class="flex items-center justify-between rounded-xl bg-[#132f67] px-3 py-2">
+                <span>Reels / Videos</span><strong>28</strong>
+              </li>
+              <li class="flex items-center justify-between rounded-xl bg-[#132f67] px-3 py-2">
+                <span>Interacciones totales</span><strong>18,420</strong>
+              </li>
+              <li class="flex items-center justify-between rounded-xl bg-[#132f67] px-3 py-2">
+                <span>CTR promedio</span><strong>4.3%</strong>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="operacional" aria-labelledby="operacional-title" class="space-y-4">
+        <div>
+          <h2 id="operacional-title" class="text-xl font-bold">
+            Bloque Inferior · Detalle Operacional
+          </h2>
+          <p class="text-sm text-[#8ea6d9]">Tablas, alertas y listados accionables.</p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-4 xl:grid-cols-3">
+          <article class="rounded-2xl bg-[#102a5c] p-4 shadow-sm ring-1 ring-[#2a467a] xl:col-span-2">
+            <div class="flex items-center justify-between">
+              <h3 class="text-base font-semibold text-slate-100">Tabla de productos</h3>
+              <span class="text-xs text-[#7e96cc]">Comisión fija: 15%</span>
+            </div>
+            <div class="mt-4 overflow-x-auto">
+              <table class="min-w-full text-left text-sm">
+                <thead>
+                  <tr class="border-b border-[#2a467a] text-xs uppercase tracking-wide text-[#7e96cc]">
+                    <th class="px-2 py-2 font-semibold">Producto</th>
+                    <th class="px-2 py-2 font-semibold">Precio</th>
+                    <th class="px-2 py-2 font-semibold">Ventas</th>
+                    <th class="px-2 py-2 font-semibold">Comisiones</th>
+                    <th class="px-2 py-2 font-semibold">Conversión</th>
+                    <th class="px-2 py-2 font-semibold">ROI</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-[#2a467a] text-[#b8c6ea]">
+                  <tr>
+                    <td class="px-2 py-2 font-medium">Producto A</td>
+                    <td class="px-2 py-2">€50</td>
+                    <td class="px-2 py-2">148</td>
+                    <td class="px-2 py-2">€1,110</td>
+                    <td class="px-2 py-2">5.4%</td>
+                    <td class="px-2 py-2 text-[#7bd4ff]">3.3x</td>
+                  </tr>
+                  <tr>
+                    <td class="px-2 py-2 font-medium">Producto B</td>
+                    <td class="px-2 py-2">€120</td>
+                    <td class="px-2 py-2">153</td>
+                    <td class="px-2 py-2">€2,760</td>
+                    <td class="px-2 py-2">4.3%</td>
+                    <td class="px-2 py-2 text-[#7bd4ff]">4.4x</td>
+                  </tr>
+                  <tr>
+                    <td class="px-2 py-2 font-medium">Producto C</td>
+                    <td class="px-2 py-2">€80</td>
+                    <td class="px-2 py-2">79</td>
+                    <td class="px-2 py-2">€945</td>
+                    <td class="px-2 py-2">3.9%</td>
+                    <td class="px-2 py-2 text-[#7bd4ff]">3.0x</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <aside class="rounded-2xl bg-[#102a5c] p-4 shadow-sm ring-1 ring-[#2a467a]">
+            <h3 class="text-base font-semibold text-slate-100">Alertas y anomalías</h3>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li class="rounded-xl border border-[#8c2f7a] bg-[#3f1f57] p-3 text-[#ff8dde]">
+                Caída de conversión en YouTube Ads: -1.2 pts en 48h.
+              </li>
+              <li class="rounded-xl border border-[#2f5e9b] bg-[#183c72] p-3 text-[#7bd4ff]">
+                Pico de conversiones en TikTok durante campaña de fin de semana.
+              </li>
+              <li class="rounded-xl border border-[#2f5e9b] bg-[#183c72] p-3 text-[#9ec5ff]">
+                CTR de stories en Instagram por debajo del umbral objetivo (3.5%).
+              </li>
+            </ul>
+          </aside>
+        </div>
+
+        <div class="grid grid-cols-1 gap-4 lg:grid-cols-2">
+          <article class="rounded-2xl bg-[#102a5c] p-4 shadow-sm ring-1 ring-[#2a467a]">
+            <h3 class="text-base font-semibold text-slate-100">Tabla de plataformas</h3>
+            <div class="mt-4 overflow-x-auto">
+              <table class="min-w-full text-left text-sm">
+                <thead>
+                  <tr class="border-b border-[#2a467a] text-xs uppercase tracking-wide text-[#7e96cc]">
+                    <th class="px-2 py-2 font-semibold">Plataforma</th>
+                    <th class="px-2 py-2 font-semibold">Alcance</th>
+                    <th class="px-2 py-2 font-semibold">Engagement</th>
+                    <th class="px-2 py-2 font-semibold">Conversiones</th>
+                    <th class="px-2 py-2 font-semibold">Mejor métrica</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-[#2a467a] text-[#b8c6ea]">
+                  <tr>
+                    <td class="px-2 py-2 font-medium">Instagram</td>
+                    <td class="px-2 py-2">52,000</td>
+                    <td class="px-2 py-2">7.6%</td>
+                    <td class="px-2 py-2">269</td>
+                    <td class="px-2 py-2 text-[#7bd4ff]">ROAS</td>
+                  </tr>
+                  <tr>
+                    <td class="px-2 py-2 font-medium">TikTok</td>
+                    <td class="px-2 py-2">44,000</td>
+                    <td class="px-2 py-2">8.2%</td>
+                    <td class="px-2 py-2">221</td>
+                    <td class="px-2 py-2 text-[#7bd4ff]">Engagement</td>
+                  </tr>
+                  <tr>
+                    <td class="px-2 py-2 font-medium">YouTube</td>
+                    <td class="px-2 py-2">30,000</td>
+                    <td class="px-2 py-2">5.4%</td>
+                    <td class="px-2 py-2">103</td>
+                    <td class="px-2 py-2 text-[#7bd4ff]">Tiempo de visualización</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="rounded-2xl bg-[#102a5c] p-4 shadow-sm ring-1 ring-[#2a467a]">
+            <h3 class="text-base font-semibold text-slate-100">Tabla de campañas</h3>
+            <div class="mt-4 overflow-x-auto">
+              <table class="min-w-full text-left text-sm">
+                <thead>
+                  <tr class="border-b border-[#2a467a] text-xs uppercase tracking-wide text-[#7e96cc]">
+                    <th class="px-2 py-2 font-semibold">Fecha</th>
+                    <th class="px-2 py-2 font-semibold">Campaña</th>
+                    <th class="px-2 py-2 font-semibold">Producto</th>
+                    <th class="px-2 py-2 font-semibold">Resultado</th>
+                    <th class="px-2 py-2 font-semibold">Rendimiento</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-[#2a467a] text-[#b8c6ea]">
+                  <tr>
+                    <td class="px-2 py-2">03/05</td>
+                    <td class="px-2 py-2 font-medium">Spring Reels Boost</td>
+                    <td class="px-2 py-2">Producto B</td>
+                    <td class="px-2 py-2">143 ventas</td>
+                    <td class="px-2 py-2 text-[#7bd4ff]">Excelente</td>
+                  </tr>
+                  <tr>
+                    <td class="px-2 py-2">28/04</td>
+                    <td class="px-2 py-2 font-medium">Story Flash Sale</td>
+                    <td class="px-2 py-2">Producto A</td>
+                    <td class="px-2 py-2">119 ventas</td>
+                    <td class="px-2 py-2 text-[#7bd4ff]">Alto</td>
+                  </tr>
+                  <tr>
+                    <td class="px-2 py-2">19/04</td>
+                    <td class="px-2 py-2 font-medium">YouTube Deep Review</td>
+                    <td class="px-2 py-2">Producto C</td>
+                    <td class="px-2 py-2">74 ventas</td>
+                    <td class="px-2 py-2 text-[#9ec5ff]">Medio</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+
+        <article class="rounded-2xl bg-[#102a5c] p-4 shadow-sm ring-1 ring-[#2a467a]">
+          <h3 class="text-base font-semibold text-slate-100">Listados con filtros rápidos</h3>
+          <div class="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-4">
+            <div class="rounded-xl bg-[#132f67] p-3 text-sm">
+              <p class="font-semibold text-slate-100">Top productos</p>
+              <p class="mt-1 text-[#8ea6d9]">1) B · 2) A · 3) C</p>
+            </div>
+            <div class="rounded-xl bg-[#132f67] p-3 text-sm">
+              <p class="font-semibold text-slate-100">Top plataformas</p>
+              <p class="mt-1 text-[#8ea6d9]">1) Instagram · 2) TikTok · 3) YouTube</p>
+            </div>
+            <div class="rounded-xl bg-[#132f67] p-3 text-sm">
+              <p class="font-semibold text-slate-100">Top campañas</p>
+              <p class="mt-1 text-[#8ea6d9]">Spring Reels, Story Flash Sale, Weekend Hook</p>
+            </div>
+            <div class="rounded-xl bg-[#132f67] p-3 text-sm">
+              <p class="font-semibold text-slate-100">Oportunidades</p>
+              <p class="mt-1 text-[#8ea6d9]">Mejorar CTA en YouTube y retargeting en TikTok.</p>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
